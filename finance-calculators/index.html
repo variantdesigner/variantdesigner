@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1010">
+<title>Finance Calculators | VariantDesigner</title>
+<meta name="description" content="Free, private financial calculators for illustrative SIP, lump sum, EMI, savings goals, inflation and emergency reserves.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header"><div class="header-inner"><a class="brand" href="https://variantdesigner.com" target="_blank" rel="noopener"><img src="../assets/official-logo-dark.webp" alt="VariantDesigner signature logo" width="58" height="58"><span><strong>VariantDesigner</strong><small>FINANCE TOOLS</small></span></a><a class="site-link" href="https://variantdesigner.com" target="_blank" rel="noopener">variantdesigner.com ↗</a></div></header>
+<main class="shell">
+  <section class="intro"><div><p class="eyebrow">PERSONAL FINANCE TOOLKIT</p><h1>Finance calculators<span>.</span></h1><p>Explore the numbers behind saving, investing and borrowing. All calculations stay on your device.</p></div><span class="currency">₹ &nbsp; Indian rupee</span></section>
+  <div class="workbench">
+    <nav id="nav" aria-label="Select calculator" class="navigation"><h2>Calculators</h2><div id="nav-items"></div><div class="nav-note">Free to use · No sign-in</div></nav>
+    <section class="panel" aria-labelledby="calculator-title"><div class="panel-heading"><div><p id="category" class="eyebrow"></p><h2 id="calculator-title"></h2><p id="calculator-desc"></p></div><button id="reset" type="button" class="quiet">Reset</button></div><form id="fields" novalidate></form><div id="error" class="error" role="alert" hidden></div><p class="assumption" id="assumption"></p></section>
+    <section class="panel result" aria-label="Calculation results" aria-live="polite"><p class="eyebrow">ESTIMATED RESULT</p><p id="result-label" class="result-label"></p><div class="result-number" id="result-number">—</div><p id="result-context" class="result-context"></p><div class="breakdown" id="breakdown"></div><div class="bar" id="bar" aria-hidden="true"></div><div class="legend" id="legend"></div><div class="metric-list" id="metrics"></div><div class="actions"><button id="copy" class="primary" type="button">Copy summary</button><button id="print" class="secondary" type="button">Print</button></div><p id="status" class="status" role="status"></p></section>
+  </div>
+  <section class="footnote"><strong>Understand the assumptions</strong><p>Outputs are illustrations, not guaranteed investment returns, loan offers or personalized financial advice. Actual results depend on market returns, taxes, fees, rounding and lender terms. The inputs are examples, not recommendations.</p></section>
+</main>
+<footer><span>© VariantDesigner</span><a href="https://github.com/variantdesigner/variantdesigner/tree/main/finance-calculators">Source & documentation ↗</a></footer>
+<script src="calculations.js"></script><script src="app.js"></script>
+</body></html>

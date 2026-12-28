@@ -40,13 +40,13 @@ VariantDesigner is an independent creative studio building practical digital pro
 
 </div>
 
-## Building next
+## Projects & roadmap
 
 Our GitHub roadmap brings together educational resources, finance utilities and practical web tools.
 
-| Planned project | Purpose |
+| Project | Purpose |
 | :--- | :--- |
-| **Finance Calculators** | Savings, budgeting and long-term financial planning |
+| **[Finance Calculators](finance-calculators/)** · Available | Six calculators: SIP, lump sum, EMI, savings goal, inflation and emergency reserve |
 | **Trading Tools** | Position sizing, risk tracking and trade journaling |
 | **Investment Dashboard** | Portfolio organization and performance tracking |
 | **Free Digital Templates** | Useful downloadable starter resources |
