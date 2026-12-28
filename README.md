@@ -1,80 +1,90 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="variantdesigner.com — independent creative studio, digital products, finance tools and creative systems" width="100%">
+<a href="https://variantdesigner.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png">
+  <img alt="VariantDesigner signature logo — variantdesigner.com | Independent creative studio" src="assets/profile-light.png" width="100%">
+</picture>
+</a>
 
-[**🌐 Website**](https://variantdesigner.com) &nbsp; • &nbsp; [**🛍️ Payhip**](https://payhip.com/VariantDesigner) &nbsp; • &nbsp; [**📦 Gumroad**](https://variantdesigner.gumroad.com/) &nbsp; • &nbsp; [**🤝 Collaborate**](https://variantdesigner.com)
+<br>
+
+[**Website**](https://variantdesigner.com) &nbsp; · &nbsp; [**Payhip**](https://payhip.com/VariantDesigner) &nbsp; · &nbsp; [**Gumroad**](https://variantdesigner.gumroad.com/) &nbsp; · &nbsp; [**Portfolio**](https://www.behance.net/variantdesigner)
 
 </div>
 
 ---
 
-## Building useful things, beautifully.
+## About the studio
 
-VariantDesigner is an independent creative studio at the intersection of **design, finance, productivity and technology**. We turn everyday problems into practical digital tools for individuals, investors, creators and businesses.
+VariantDesigner is an independent creative studio building practical digital products and tools at the intersection of **design, finance and productivity**. Our focus is to make everyday planning, financial organization and business workflows simpler, clearer and more useful.
 
-### What we create
+## What we build
 
-| 📊 Finance & investing | 🧩 Digital products |
+| 📊 Finance & investing | 🗂️ Digital products |
 | :--- | :--- |
-| Financial planners, investment trackers, trading journals and interactive calculators. | Printable PDFs, Excel and Google Sheets templates, educational ebooks and digital kits. |
-| **⚙️ Productivity systems** | **🎨 Creative studio** |
-| Notion workspaces, dashboards, tracking systems and workflows. | Brand assets, custom designs, web experiences and freelance solutions. |
-| **🤖 AI & automation** | **📚 Education** |
-| Exploring lightweight web tools and practical AI-assisted workflows. | Accessible, research-oriented personal finance and investing content. |
+| Trading journals, financial planners, investment trackers, calculators and dashboards. | Printable planners, PDF resources, educational ebooks, Excel and Google Sheets templates. |
+| **⚙️ Productivity systems** | **✦ Creative & freelance studio** |
+| Custom Notion workspaces, trackers, dashboards and reusable workflows. | Brand design, digital assets, visual experiences and bespoke client solutions. |
 
-### Tools & areas of focus
+## Tools & technology
 
 <div align="center">
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-0F9D58?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-111111?style=for-the-badge&logo=notion&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00A9BD?style=for-the-badge&logo=canva&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-171717?style=for-the-badge&logo=notion&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00979E?style=for-the-badge&logo=canva&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
----
+## Building next
 
-## Project roadmap
+Our GitHub roadmap brings together educational resources, finance utilities and practical web tools.
 
-A growing collection of practical resources and tools. These are planned project areas, not claims of already-published repositories.
-
-| Project | What we're working toward |
+| Planned project | Purpose |
 | :--- | :--- |
-| **Finance Calculators** | Budgeting, savings and long-term investment planning utilities |
-| **Trading Tools** | Trade journaling, position sizing and risk management tools |
-| **Investment Dashboards** | Portfolio organization and performance tracking |
-| **Free Digital Templates** | Useful starter templates for everyday financial organization |
-| **VariantDesigner Tools** | Simple, accessible productivity web utilities |
+| **Finance Calculators** | Savings, budgeting and long-term financial planning |
+| **Trading Tools** | Position sizing, risk tracking and trade journaling |
+| **Investment Dashboard** | Portfolio organization and performance tracking |
+| **Free Digital Templates** | Useful downloadable starter resources |
+| **VariantDesigner Tools** | Productivity utilities and everyday workflow tools |
 
-## Our brand ecosystem
+## Our ecosystem
 
 | Brand | Focus |
 | :--- | :--- |
-| **VariantDesigner** | Digital products, creative design & freelance solutions |
-| **VariantInvestor** | Investing, business & stock market education |
-| **VariantInvestorMutualFund** | Mutual fund education & research-oriented content |
+| **VariantDesigner** | Digital products, creative systems and freelance design |
+| **VariantInvestor** | Business and stock market education |
+| **VariantInvestorMutualFund** | Mutual fund education and research-oriented content |
 
-## Discover our work
+---
 
-| Digital shop | Merchandise |
+## Explore the studio
+
+| Digital products | Design & merchandise |
 | :--- | :--- |
-| [Payhip](https://payhip.com/VariantDesigner) | [TeePublic](https://www.teepublic.com/user/variantdesigner) |
-| [Gumroad](https://variantdesigner.gumroad.com/) | [Redbubble](https://www.redbubble.com/people/mukuljindal/shop?anchor=profile) |
+| [Payhip Store](https://payhip.com/VariantDesigner) | [Behance Portfolio](https://www.behance.net/variantdesigner) |
+| [Gumroad Store](https://variantdesigner.gumroad.com/) | [TeePublic](https://www.teepublic.com/user/variantdesigner) · [Redbubble](https://www.redbubble.com/people/mukuljindal/shop?anchor=profile) |
 
-**Available for creative collaborations, custom dashboards, productivity systems and digital product design.**
+Interested in a custom finance dashboard, digital product, or creative collaboration? [**Start a project with VariantDesigner.**](https://variantdesigner.com)
 
 ---
 
 <div align="center">
 
-<img src="assets/variantdesigner-logo.svg" alt="variantdesigner.com wordmark" width="280">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/official-logo-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/official-logo-light.webp">
+  <img alt="Original VariantDesigner signature logo" src="assets/official-logo-light.webp" width="130">
+</picture>
 
-**Create with purpose. Learn continuously. Build for the long term.**
+**Create with purpose. Build for the long term.**
 
 [variantdesigner.com](https://variantdesigner.com)
 
-<sub>Finance-related resources are educational tools, not investment advice.</sub>
+<sub>Financial resources are for educational and organizational purposes, not investment advice.</sub>
 
 </div>
