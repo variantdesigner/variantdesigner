@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="VariantDesigner — independent creative studio, digital products, finance tools and creative systems" width="100%">
+<img src="assets/profile-banner.svg" alt="variantdesigner.com — independent creative studio, digital products, finance tools and creative systems" width="100%">
 
 [**🌐 Website**](https://variantdesigner.com) &nbsp; • &nbsp; [**🛍️ Payhip**](https://payhip.com/VariantDesigner) &nbsp; • &nbsp; [**📦 Gumroad**](https://variantdesigner.gumroad.com/) &nbsp; • &nbsp; [**🤝 Collaborate**](https://variantdesigner.com)
 
@@ -69,7 +69,7 @@ A growing collection of practical resources and tools. These are planned project
 
 <div align="center">
 
-<img src="assets/variantdesigner-logo.svg" alt="VariantDesigner VD logo" width="88">
+<img src="assets/variantdesigner-logo.svg" alt="variantdesigner.com wordmark" width="280">
 
 **Create with purpose. Learn continuously. Build for the long term.**
 
