@@ -1,63 +1,79 @@
 <div align="center">
 
-# VariantDesigner
+<img src="assets/profile-banner.svg" alt="VariantDesigner — independent creative studio, digital products, finance tools and creative systems" width="100%">
 
-### Design smarter. Build better. Create value.
-
-**Digital Products · Finance Tools · Creative Systems · Freelance Studio**
-
-[Website](https://variantdesigner.com) · [Digital Shop](https://payhip.com/VariantDesigner) · [Gumroad](https://variantdesigner.gumroad.com/) · [Collaborate](https://variantdesigner.com)
+[**🌐 Website**](https://variantdesigner.com) &nbsp; • &nbsp; [**🛍️ Payhip**](https://payhip.com/VariantDesigner) &nbsp; • &nbsp; [**📦 Gumroad**](https://variantdesigner.gumroad.com/) &nbsp; • &nbsp; [**🤝 Collaborate**](https://variantdesigner.com)
 
 </div>
 
 ---
 
-## About VariantDesigner
+## Building useful things, beautifully.
 
-VariantDesigner is an independent creative studio focused on turning everyday problems into practical, thoughtfully designed digital solutions. We combine design, productivity and financial education to build tools that help individuals, creators and businesses work smarter.
+VariantDesigner is an independent creative studio at the intersection of **design, finance, productivity and technology**. We turn everyday problems into practical digital tools for individuals, investors, creators and businesses.
 
-## What we're building
+### What we create
 
-| Focus | Projects |
+| 📊 Finance & investing | 🧩 Digital products |
 | :--- | :--- |
-| 📊 **Finance & investing** | Personal finance planners, investment trackers, trading journals and financial dashboards |
-| 🧩 **Digital products** | Printable PDF planners, Excel and Google Sheets templates, digital kits and educational ebooks |
-| ⚙️ **Productivity systems** | Notion workspaces, dashboards, trackers and workflow templates |
-| 🎨 **Creative studio** | Brand assets, visual design, digital experiences and custom freelance projects |
-| 🤖 **AI & automation** | Exploring useful AI-assisted workflows and lightweight web tools |
+| Financial planners, investment trackers, trading journals and interactive calculators. | Printable PDFs, Excel and Google Sheets templates, educational ebooks and digital kits. |
+| **⚙️ Productivity systems** | **🎨 Creative studio** |
+| Notion workspaces, dashboards, tracking systems and workflows. | Brand assets, custom designs, web experiences and freelance solutions. |
+| **🤖 AI & automation** | **📚 Education** |
+| Exploring lightweight web tools and practical AI-assisted workflows. | Accessible, research-oriented personal finance and investing content. |
 
-## Our ecosystem
+### Tools & areas of focus
 
-- **VariantDesigner** — Digital products, design and freelance solutions.
-- **VariantInvestor** — Business, stock market and investing education.
-- **VariantInvestorMutualFund** — Mutual fund education and research-oriented content.
+<div align="center">
 
-## Tools & areas of focus
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-0F9D58?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-111111?style=for-the-badge&logo=notion&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00A9BD?style=for-the-badge&logo=canva&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
-`Excel` · `Google Sheets` · `Notion` · `Canva` · `Financial Dashboards` · `Digital Design` · `Web Tools` · `AI Workflows`
+</div>
 
-## Current roadmap
+---
 
-- Build a library of practical personal finance and investing resources.
-- Develop reusable templates and tools that simplify financial organization.
-- Explore web-based calculators and productivity utilities.
-- Share selected projects, documentation and useful resources here on GitHub.
+## Project roadmap
 
-## Let's collaborate
+A growing collection of practical resources and tools. These are planned project areas, not claims of already-published repositories.
 
-Open to creative collaborations, custom digital products, dashboard design and productivity systems.
-
-| Explore | Link |
+| Project | What we're working toward |
 | :--- | :--- |
-| Official website | [variantdesigner.com](https://variantdesigner.com) |
-| Digital products | [Payhip](https://payhip.com/VariantDesigner) · [Gumroad](https://variantdesigner.gumroad.com/) |
-| Merchandise | [TeePublic](https://www.teepublic.com/user/variantdesigner) · [Redbubble](https://www.redbubble.com/people/mukuljindal/shop?anchor=profile) |
+| **Finance Calculators** | Budgeting, savings and long-term investment planning utilities |
+| **Trading Tools** | Trade journaling, position sizing and risk management tools |
+| **Investment Dashboards** | Portfolio organization and performance tracking |
+| **Free Digital Templates** | Useful starter templates for everyday financial organization |
+| **VariantDesigner Tools** | Simple, accessible productivity web utilities |
+
+## Our brand ecosystem
+
+| Brand | Focus |
+| :--- | :--- |
+| **VariantDesigner** | Digital products, creative design & freelance solutions |
+| **VariantInvestor** | Investing, business & stock market education |
+| **VariantInvestorMutualFund** | Mutual fund education & research-oriented content |
+
+## Discover our work
+
+| Digital shop | Merchandise |
+| :--- | :--- |
+| [Payhip](https://payhip.com/VariantDesigner) | [TeePublic](https://www.teepublic.com/user/variantdesigner) |
+| [Gumroad](https://variantdesigner.gumroad.com/) | [Redbubble](https://www.redbubble.com/people/mukuljindal/shop?anchor=profile) |
+
+**Available for creative collaborations, custom dashboards, productivity systems and digital product design.**
 
 ---
 
 <div align="center">
 
+<img src="assets/variantdesigner-logo.svg" alt="VariantDesigner VD logo" width="88">
+
 **Create with purpose. Learn continuously. Build for the long term.**
+
+[variantdesigner.com](https://variantdesigner.com)
 
 <sub>Finance-related resources are educational tools, not investment advice.</sub>
 
